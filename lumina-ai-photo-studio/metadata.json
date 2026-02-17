@@ -1,0 +1,8 @@
+
+{
+  "name": "Lumina AI Photo Studio",
+  "description": "A world-class AI-powered photo editor and image generator leveraging Gemini 2.5 Flash Image for professional-grade enhancements, realistic generation, and intelligent object removal.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
